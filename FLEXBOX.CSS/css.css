@@ -1,0 +1,104 @@
+.main-container{
+    display: flex ;
+    align-items: center;
+    flex-direction: column;
+    justify-content:center ;
+    
+    
+    
+}
+.profile {
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    
+
+}
+
+
+
+.menu{
+    display: flex;
+    align-items: center;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 25px; ;
+
+}
+
+.button-list{
+    display: flex;
+    align-items: center;
+    flex-direction:column ;
+    gap: 30px;
+}
+
+.profile img{
+    border-radius: 100px;
+    padding: 15px;
+}
+
+body{
+    background-color: white;
+    border-radius: 100px;
+    
+}
+.menu a{
+    text-decoration: none;
+}
+.menu .youtube{
+    background-color: red;
+    border-radius: 2px;
+    color: antiquewhite;
+    
+}
+
+.menu .github{
+    background-color: aquamarine;
+    border-radius: 2px;
+    color: black;
+}
+
+.menu .instagram{
+    background-color: deeppink;
+    border-radius: 2px;
+    color: azure;
+}
+.main-container{
+    background-color: turquoise;
+    
+}
+
+.menu{
+    background-color: azure;
+
+    
+}
+
+button {
+    padding-inline: 65px;
+    border-radius: 20px;
+    color: burlywood;
+    margin-top: 50px;
+}
+
+.header{
+    background-color: antiquewhite;
+}
+
+.button-1{
+    background-color: blue;
+    padding: 20px;
+}
+
+.button-2{
+    background-color: greenyellow;
+    padding: 20px;
+}
+
+.button-3{
+    background-color: red;
+    padding: 20px;
+    
+}
